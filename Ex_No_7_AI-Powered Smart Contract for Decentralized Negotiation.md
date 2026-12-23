@@ -103,6 +103,14 @@ If the buyer’s offer is fair, the deal is executed.
 If the offer is too low, the contract suggests a counteroffer.
 
 
+# Output
+
+
+<img width="1920" height="1020" alt="Screenshot 2026-12-23 105506" src="https://github.com/user-attachments/assets/fbc8847e-ac80-43ed-be79-58e2e192e10b" />
+<img width="1920" height="1020" alt="Screenshot 2026-12-23 105047" src="https://github.com/user-attachments/assets/17ac395f-af5b-42c8-8d4c-4d6317c2ea56" />
+<img width="1920" height="1020" alt="Screenshot 2026-12-23 104803" src="https://github.com/user-attachments/assets/0010373d-2563-49ce-91f4-d2d09397325b" />
+
+
 
 # High-Level Overview:
 First-of-its-kind AI-powered pricing contract.
